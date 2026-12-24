@@ -17,7 +17,7 @@ Before initiating any destructive sequence:
 1. **Verify Active AWS Context**:
    ```bash
    aws sts get-caller-identity
-   # Ensure Account is 205639151266 and User is Terraform-User
+   # Ensure Account is 205639****** and User is Terraform-User
    ```
 2. **Confirm Target Region**:
    ```bash

@@ -13,7 +13,7 @@
 ```bash
 # 1.1 Verify Caller Identity
 aws sts get-caller-identity
-# Output: Account 205639151266, User Terraform-User (Exit code: 0)
+# Output: Account 205639******, User Terraform-User (Exit code: 0)
 
 # 1.2 Sync S3 Reports
 aws s3 sync s3://expense-tracker-bucket-yd2026/reports/ evidence/final-teardown-2026-10-17/backups/s3_reports/
